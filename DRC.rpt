@@ -1,0 +1,68 @@
+** Drc report for full bridge.kicad_pcb **
+** Created on 2025-06-10T13:46:23+0530 **
+
+** Found 14 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(113.5000 mm, 114.0000 mm): Track [Earth] on B.Cu, length 0.5000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(117.5000 mm, 115.0000 mm): Track [unconnected-(J2-Pin_2-Pad2)] on B.Cu, length 1.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(115.0000 mm, 115.0000 mm): Track [<no net>] on F.Cu, length 1.4142 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(116.5000 mm, 115.0000 mm): Track [<no net>] on F.Cu, length 1.5000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(128.0000 mm, 112.0000 mm): Track [Earth] on B.Cu, length 1.1815 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(32.0385 mm, 116.6000 mm): Track [unconnected-(J3-Pin_2-Pad2)] on B.Cu, length 6.3095 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(36.9010 mm, 111.3296 mm): Track [unconnected-(J3-Pin_1-Pad1)] on B.Cu, length 0.1661 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(87.5000 mm, 116.5000 mm): Track [Net-(D1-K)] on B.Cu, length 0.5000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(78.0000 mm, 117.0000 mm): Track [Net-(D1-K)] on B.Cu, length 2.5000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(86.0000 mm, 115.5000 mm): Track [<no net>] on F.Cu, length 1.4142 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(80.5000 mm, 117.0000 mm): Track [<no net>] on F.Cu, length 2.1213 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(57.4385 mm, 122.4625 mm): Track [Net-(D2-K)] on B.Cu, length 0.7941 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(66.6625 mm, 108.6625 mm): Track [Net-(D1-A)] on B.Cu, length 1.2542 mm
+[invalid_outline]: Board has malformed outline (no edges found on Edge.Cuts layer)
+    Local override; error
+    @(0.0000 mm, 0.0000 mm): PCB
+
+** Found 4 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(66.6625 mm, 108.6625 mm): Track [Net-(D1-A)] on B.Cu, length 1.2542 mm
+    @(68.5800 mm, 110.5000 mm): Track [Net-(D1-A)] on B.Cu, length 8.3400 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.5000 mm, 116.5000 mm): Track [Net-(D1-K)] on B.Cu, length 0.5000 mm
+    @(78.0000 mm, 117.0000 mm): Track [Net-(D1-K)] on B.Cu, length 2.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.5000 mm, 114.0000 mm): Track [Earth] on B.Cu, length 0.5000 mm
+    @(115.0000 mm, 110.5000 mm): Track [Earth] on B.Cu, length 3.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.4200 mm, 120.5000 mm): Track [Net-(D2-K)] on B.Cu, length 5.6569 mm
+    @(57.4385 mm, 122.4625 mm): Track [Net-(D2-K)] on B.Cu, length 0.7941 mm
+
+** Found 0 Footprint errors **
+
+** End of Report **
